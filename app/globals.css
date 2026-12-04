@@ -201,6 +201,12 @@ html.light .video-shell {
   background: #090611;
 }
 
+.hero-screen-video {
+  aspect-ratio: 16 / 10;
+  min-height: 0;
+  object-fit: cover;
+}
+
 .scanline {
   background: linear-gradient(
     90deg,
@@ -214,3 +220,27 @@ html.light .video-shell {
 html.light .hero-glow {
   opacity: 0.55;
 }
+
+@keyframes process-marquee-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.process-marquee {
+  animation: process-marquee-left 34s linear infinite;
+}
+
+.process-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-marquee {
+    animation: none;
+  }
+}
+

@@ -16,10 +16,16 @@ export default function EnterpriseCasesPage() {
       <main>
         <section className="section section-line">
           <div className="container-page">
-            <p className="eyebrow">ENTERPRISE CASES</p>
+            <Link
+              href="/"
+              className="text-sm font-semibold text-muted transition hover:text-fg"
+            >
+              ← 返回首页
+            </Link>
+            <p className="eyebrow mt-6">ENTERPRISE CASES</p>
             <h1 className="h-section">企业 AI 落地案例</h1>
             <p className="lead">
-              六个场景，同一套写法：业务卡点 → Agent 接手段 → 人守决策口 → 落地状态。点进去看细节。
+              八个场景，同一套写法：业务卡点 → Agent 接手段 → 人守决策口 → 落地状态。录屏和交互演示请到顶部「案例演示」切换，不堆在这一页。
             </p>
 
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -34,7 +40,8 @@ export default function EnterpriseCasesPage() {
                       src={item.cover}
                       alt={item.title}
                       fill
-                      className="object-cover transition duration-500 group-hover:scale-105"
+                      unoptimized
+                      className="object-cover transition duration-200 group-hover:scale-[1.02]"
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
                   </div>

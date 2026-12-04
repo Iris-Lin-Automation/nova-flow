@@ -24,9 +24,9 @@ const posters = [
     href: "/ai/enterprise/qa-knowledge-base",
   },
   {
-    tag: "个人知识库",
-    title: "资料沉淀成可调用资产",
-    body: "笔记、文档、素材结构化，随时被 Agent 调用。",
+    tag: "SOP 规则引擎",
+    title: "业务规则沉淀成可执行资产",
+    body: "计费、审批、风控规则结构化，随时被 Agent 调用与审计。",
     image: "/images/posters/pkb.webp",
     href: "/ai/enterprise/qa-knowledge-base",
   },
@@ -39,7 +39,7 @@ export function PosterWall() {
         <p className="eyebrow">CASE POSTER</p>
         <h2 className="h-section">案例海报，自己在墙上走。</h2>
         <p className="lead">
-          经营日报、协同调度、企业知识库、个人知识库——每张海报都能点进对应案例。
+          经营日报、协同调度、企业私有知识库、SOP 规则引擎——每张海报都能点进对应案例。
         </p>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -54,7 +54,7 @@ export function PosterWall() {
                   src={item.image}
                   alt={item.title}
                   fill
-                  className="object-cover transition duration-500 group-hover:scale-105"
+                  className="object-cover transition duration-200 group-hover:scale-[1.02]"
                   sizes="(max-width: 768px) 50vw, 25vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />

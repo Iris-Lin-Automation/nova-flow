@@ -1,0 +1,48 @@
+【演示用 · 全部虚构】现场复制其中一条到 Agent 对话框即可。
+
+========== 询盘 A：德国 Hans（老询盘跟进）==========
+Hi,
+
+This is Hans from NordHaus Trading GmbH (Germany).
+We received your sample of PJ-Kettle-1.8L last week.
+Please confirm:
+1) Can you do German plug + CE docs in the carton?
+2) Best FOB Jiangmen price for 800 pcs?
+3) Lead time if we place PO this week?
+
+Also we are comparing with a Vietnam supplier — please make your offer competitive.
+
+Thanks,
+Hans Mueller
+
+========== 询盘 B：西班牙 Carlos（新客户首询）==========
+Hello,
+
+We are CasaAqua Bathroom SL from Spain.
+Interested in your thermostatic shower set PJ-SH-Thermostatic.
+Need:
+- Spanish manual + packaging artwork
+- MOQ and FOB price
+- Sample cost and shipping to Valencia
+- Can you do neutral packing for our brand later?
+
+Please reply in English.
+Carlos Ruiz
+
+========== 询盘 C：越南 An（老客户复购+紧急）==========
+Hi,
+
+Need restock PJ-MLED-H4 for Black Friday prep.
+Qty: 5000 pcs
+Same spec as last order.
+Can you ship in 20 days?
+Confirm unit price and deposit terms (30% T/T as usual).
+
+Thanks,
+Nguyen Van An
+SEA Moto Parts Co.
+
+========== 现场演示口令（中文，给老板看懂）==========
+1. 「Hans 上次样品反馈了，帮我起草英文回复，带上德规插头、CE、800 台报价和交期」
+2. 「新客户 Carlos 问花洒，按 FAQ 和客户表回，要样品与西语说明书」
+3. 「An 要 5000 个大灯，查历史价和交期，出一封确认邮件」

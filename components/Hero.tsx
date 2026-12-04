@@ -33,8 +33,8 @@ export function Hero() {
             <a href="#contact" className="btn-primary">
               免费流程诊断 → 看真实案例
             </a>
-            <a href="#demo" className="btn-secondary">
-              看动态演示
+            <a href="/demo/delivery" className="btn-secondary">
+              看案例演示
             </a>
           </div>
           <p className="mt-3 text-sm text-soft">微信 {site.wechat} · 不推销、先诊断</p>

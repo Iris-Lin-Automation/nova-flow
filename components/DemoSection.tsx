@@ -1,12 +1,12 @@
 import { DemoVideo } from "@/components/DemoVideo";
 
-const pains = [
+const qianchuanPains = [
   "每天早上要登好几个后台：抖店看 GMV / 订单 / 退款率，千川看消耗 / ROI",
   "再导表、Excel 算指标、截图发老板——数据还经常滞后",
   "多店铺一开，手工汇总更累，真正该盯的异常反而被淹没",
 ];
 
-const features = [
+const qianchuanFeatures = [
   {
     title: "自动抓数汇总",
     body: "每天早上自动汇总店铺经营与广告消耗，不用再逐个后台导出。",
@@ -18,6 +18,27 @@ const features = [
   {
     title: "飞书一键推送",
     body: "结构化日报 / 周报自动发到飞书群，打开消息就能看全局。",
+  },
+];
+
+const reportPains = [
+  "经营数据散落在多张表里，每月靠人往模板里拼，口径一变就要全链路重算",
+  "出表慢、责任难追，老板要数字时还在等 Excel",
+  "算完还要截图发群，文件版本多、对不上号",
+];
+
+const reportFeatures = [
+  {
+    title: "飞书里直接下指令",
+    body: "对 Agent 说「帮我处理 5 月经营报表」，系统自动拉数、对齐口径、跑计算。",
+  },
+  {
+    title: "脚本执行可授权",
+    body: "跑批过程可见：允许一次 / 本会话 / 始终 / 拒绝，关键步骤人来点头。",
+  },
+  {
+    title: "结果回写到桌面和会话",
+    body: "完成后推送收入、环比、净利率等摘要，并把 Excel 发回飞书，可打开或下载。",
   },
 ];
 
@@ -47,7 +68,7 @@ export function DemoSection() {
               痛点
             </p>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-muted">
-              {pains.map((item) => (
+              {qianchuanPains.map((item) => (
                 <li key={item} className="flex gap-3">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
                   <span>{item}</span>
@@ -61,7 +82,7 @@ export function DemoSection() {
               脚本能做什么
             </p>
             <div className="mt-4 space-y-4">
-              {features.map((item, index) => (
+              {qianchuanFeatures.map((item, index) => (
                 <div key={item.title}>
                   <p className="text-sm font-semibold text-fg">
                     {index + 1}. {item.title}
@@ -85,6 +106,56 @@ export function DemoSection() {
           <a href="#contact" className="btn-primary shrink-0">
             预约流程试跑
           </a>
+        </div>
+
+        <div className="mt-16">
+          <p className="eyebrow">LIVE DEMO · 02</p>
+          <h2 className="h-section">真实录屏：经营报表自动运行。</h2>
+          <p className="lead">
+            在飞书里说一句「处理 5 月经营报表」，数据拉取、口径计算、Excel
+            回写都自动完成，人只看结果。
+          </p>
+
+          <div className="mt-10">
+            <DemoVideo
+              src="/videos/report-automation-demo.mp4"
+              poster="/videos/report-automation-demo-poster.jpg"
+              title="经营报表自动运行 · 真实录屏"
+              caption="滑入视口自动静音播放，可打开声音或用控制条操作。"
+            />
+          </div>
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">
+            <div className="panel p-6">
+              <p className="text-xs font-semibold tracking-[0.16em] text-soft uppercase">
+                痛点
+              </p>
+              <ul className="mt-4 space-y-3 text-sm leading-7 text-muted">
+                {reportPains.map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="panel p-6">
+              <p className="text-xs font-semibold tracking-[0.16em] text-soft uppercase">
+                录屏里发生了什么
+              </p>
+              <div className="mt-4 space-y-4">
+                {reportFeatures.map((item, index) => (
+                  <div key={item.title}>
+                    <p className="text-sm font-semibold text-fg">
+                      {index + 1}. {item.title}
+                    </p>
+                    <p className="mt-1 text-sm leading-6 text-muted">{item.body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

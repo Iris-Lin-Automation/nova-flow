@@ -17,12 +17,12 @@ const overviewSteps = [
 ];
 
 const caseCards = [
-  { name: "采购跟单", status: "已落地", note: "链接进任务，人只拍板付款" },
-  { name: "经营报表", status: "已落地", note: "多源对齐，一键交付" },
-  { name: "财务体检", status: "已落地", note: "全表筛异常，人签字" },
-  { name: "知识问答", status: "已落地", note: "秒回带出处，答不了转人" },
-  { name: "异常闭环", status: "进行中", note: "发现 → 跟进 → 复盘" },
-  { name: "调度中枢", status: "已落地", note: "排队定时，回写飞书" },
+  { name: "运单盯进度", status: "已落地", note: "延误滞留自动推卡片" },
+  { name: "规格秒问秒回", status: "已落地", note: "询盘自动记成一行" },
+  { name: "采购自动排任务", status: "已落地", note: "链接进任务，人只拍板" },
+  { name: "多表合成报表", status: "已落地", note: "口径对齐，一键交付" },
+  { name: "财务表自动体检", status: "已落地", note: "异常标出，人签字" },
+  { name: "指令排队推飞书", status: "已落地", note: "忙时不丢单，到点交" },
 ];
 
 export function MotionShowcase({

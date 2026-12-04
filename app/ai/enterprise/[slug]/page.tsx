@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { caseDetails, getCaseBySlug } from "@/lib/cases";
+import { HeroScreenVideo } from "@/components/HeroScreenVideo";
+import { IndustryDemo } from "@/components/IndustryDemo";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
@@ -28,26 +30,56 @@ export default async function CaseDetailPage({ params }: Props) {
   const item = getCaseBySlug(slug);
   if (!item) notFound();
 
+  const demoVariant =
+    slug === "logistics-tracking"
+      ? ("logistics" as const)
+      : slug === "trade-spec-qa"
+        ? ("trade" as const)
+        : null;
+
   return (
     <>
       <SiteHeader />
       <main>
         <section className="section section-line">
           <div className="container-page max-w-4xl">
-            <Link href="/ai/enterprise" className="text-sm font-semibold text-muted hover:text-fg">
-              ← 返回企业 AI 案例
-            </Link>
-
-            <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl border border-line">
-              <Image
-                src={item.cover}
-                alt={item.title}
-                fill
-                className="object-cover"
-                priority
-                sizes="(max-width: 900px) 100vw, 800px"
-              />
+            <div className="flex flex-wrap items-center gap-4">
+              <Link href="/" className="text-sm font-semibold text-muted hover:text-fg">
+                ← 返回首页
+              </Link>
+              <Link href="/demo/report" className="text-sm font-semibold text-muted hover:text-fg">
+                案例演示
+              </Link>
+              <Link href="/ai/enterprise" className="text-sm font-semibold text-muted hover:text-fg">
+                全部企业案例
+              </Link>
             </div>
+
+            {demoVariant ? (
+              <div className="mt-6">
+                <IndustryDemo variant={demoVariant} />
+              </div>
+            ) : slug === "report-automation" ? (
+              <div className="mt-6">
+                <HeroScreenVideo
+                  src="/videos/report-automation-demo.mp4"
+                  poster="/videos/report-automation-demo-poster.jpg"
+                  title="真实录屏：经营报表自动运行"
+                />
+              </div>
+            ) : (
+              <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl border border-line">
+                <Image
+                  src={item.cover}
+                  alt={item.title}
+                  fill
+                  unoptimized
+                  className="object-cover"
+                  priority
+                  sizes="(max-width: 900px) 100vw, 800px"
+                />
+              </div>
+            )}
 
             <p className="eyebrow mt-8">企业 AI · 真实落地</p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight text-fg sm:text-4xl">

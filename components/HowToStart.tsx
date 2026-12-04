@@ -21,13 +21,13 @@ export function HowToStart() {
 
         <div className="mt-10 rounded-2xl border border-dashed border-line bg-soft px-6 py-8">
           <p className="text-[11px] font-semibold tracking-[0.16em] text-soft uppercase">
-            PERSONAL
+            ENTERPRISE ASSET
           </p>
           <p className="mt-3 max-w-3xl text-lg font-semibold text-fg">
-            企业之外，我也把 AI 用在个人日常——内容创作、私人助理、知识管理。
+            除流程 Agent 外，我们也帮企业沉淀私有知识库与 SOP 规则引擎——让制度、规格、报价成为可调用的业务资产。
           </p>
           <a href="#contact" className="mt-4 inline-flex text-sm font-semibold text-body transition hover:opacity-80">
-            聊个人知识库搭建 →
+            聊企业私有知识库搭建 →
           </a>
         </div>
       </div>

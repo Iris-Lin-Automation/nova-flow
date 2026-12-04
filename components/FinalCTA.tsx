@@ -24,7 +24,10 @@ export function FinalCTA() {
                   发邮件合作
                 </a>
               </div>
-              <p className="mt-3 text-sm text-soft">微信聊 15 分钟 · {site.wechat}</p>
+              <p className="mt-3 text-sm text-soft">
+                微信 {site.wechat} · 添加微信，免费获取《外贸/供应链单据 AI 识别与风控场景演示
+                Video》
+              </p>
             </div>
 
             <div

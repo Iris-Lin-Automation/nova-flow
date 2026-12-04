@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { caseDetails } from "@/lib/cases";
 import { metrics } from "@/lib/site";
-import { MotionShowcase } from "@/components/MotionShowcase";
 
 export function Cases() {
   return (
@@ -13,15 +12,17 @@ export function Cases() {
             <p className="eyebrow">ENTERPRISE</p>
             <h2 className="h-section">企业落地，先把一条真实流程跑通。</h2>
           </div>
-          <Link href="/ai/enterprise" className="btn-secondary">
-            全部企业案例 →
-          </Link>
+          <div className="flex flex-wrap gap-3">
+            <Link href="/demo/delivery" className="btn-secondary">
+              切换案例演示 →
+            </Link>
+            <Link href="/ai/enterprise" className="btn-secondary">
+              全部企业案例 →
+            </Link>
+          </div>
         </div>
         <p className="lead">
-          采购跟单、经营出表、财务体检、异常闭环、调度中枢、知识问答——都适合先试一条：过程可追踪，结果可复核。
-        </p>
-        <p className="mt-3 max-w-3xl text-sm leading-6 text-soft">
-          案例主题对齐常见企业落地场景，表述已按 Nova Flow 口径重写，强调飞书协同与人审边界。
+          物流追踪、大宗规格、采购跟单、经营出表、财务体检——都适合先试一条。完整录屏和交互演示在「案例演示」里切换，不堆在首页。
         </p>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -32,14 +33,6 @@ export function Cases() {
               <p className="mt-3 text-sm leading-6 text-muted">{item.desc}</p>
             </article>
           ))}
-        </div>
-
-        <div className="mt-10">
-          <MotionShowcase
-            variant="cases"
-            title="企业案例矩阵 · 原创动态示意"
-            caption="5 个已落地 · 1 个进行中。卡片轮播展示能力版图。"
-          />
         </div>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -54,7 +47,8 @@ export function Cases() {
                   src={item.cover}
                   alt={item.title}
                   fill
-                  className="object-cover transition duration-500 group-hover:scale-105"
+                  unoptimized
+                  className="object-cover transition duration-200 group-hover:scale-[1.02]"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
               </div>
@@ -73,25 +67,11 @@ export function Cases() {
                     {item.status}
                   </span>
                 </div>
-                <h3 className="mt-3 text-base font-semibold text-fg">
-                  {item.title.split("：")[0]}
-                </h3>
+                <h3 className="mt-3 text-base font-semibold leading-6 text-fg">{item.title}</h3>
                 <p className="mt-1 text-sm text-muted">{item.shortDesc} →</p>
               </div>
             </Link>
           ))}
-        </div>
-
-        <div className="panel mt-10 flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="text-lg font-semibold text-fg">有一条流程想先试？</p>
-            <p className="mt-1 text-sm text-muted">
-              先拿一个采购、报表、对账或飞书审批流程跑起来，比空谈 AI 更快。
-            </p>
-          </div>
-          <a href="#contact" className="btn-primary shrink-0">
-            预约流程试跑
-          </a>
         </div>
       </div>
     </section>

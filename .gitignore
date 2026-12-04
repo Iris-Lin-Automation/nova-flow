@@ -5,3 +5,10 @@ dist
 .DS_Store
 *.log
 .env*.local
+.vercel
+.env*
+/.alipay-sandbox.json
+/.alipay-sandbox.*
+.data/
+*.tsbuildinfo
+.wrangler/

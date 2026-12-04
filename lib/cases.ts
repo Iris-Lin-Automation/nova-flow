@@ -21,8 +21,8 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "process-orchestration",
     status: "已落地",
-    title: "采购跟单 Agent：链接进来，任务自动排；人只拍板和付款",
-    shortDesc: "执行自动化，决策留给人",
+    title: "采购链接进来自动排任务，人只拍板付款",
+    shortDesc: "抄规格、对 SKU、加车都自动做",
     cover: "/images/ai/covers/process-orchestration.webp",
     tone: "from-violet-700 via-violet-950 to-fuchsia-900",
     date: "2026-05-30",
@@ -58,8 +58,8 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "report-automation",
     status: "已落地",
-    title: "经营报表引擎：多源数据进，一份可决策报表出",
-    shortDesc: "多表对齐，一键交付",
+    title: "多份表自动合成一份经营报表",
+    shortDesc: "口径对齐，一键出可决策表",
     cover: "/images/ai/covers/report-automation.webp",
     tone: "from-indigo-700 via-slate-950 to-violet-900",
     date: "2026-05-30",
@@ -90,8 +90,8 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "data-flywheel",
     status: "进行中",
-    title: "经营异常闭环：看见问题还不够，要盯到有结果",
-    shortDesc: "发现 → 跟进 → 复盘",
+    title: "经营问题自动发现并盯到有结果",
+    shortDesc: "异常推责任人，到期自动复查",
     cover: "/images/ai/covers/issue-pipeline.jpg",
     tone: "from-amber-700 via-violet-950 to-purple-900",
     date: "2026-08-02",
@@ -139,8 +139,8 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "audit-workpaper",
     status: "已落地",
-    title: "财务审计辅助：多维成本全表体检，异常分级后人签字",
-    shortDesc: "全表体检，分级复核",
+    title: "财务成本表自动体检，异常标出来人签字",
+    shortDesc: "AI 先筛异常，人只审关键单",
     cover: "/images/ai/covers/audit-workpaper.jpg",
     tone: "from-emerald-800 via-slate-950 to-violet-900",
     date: "2026-05-30",
@@ -178,9 +178,9 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "agent-orchestration",
     status: "已落地",
-    title: "多 Agent 调度中枢：排队、定时、产物回写飞书",
-    shortDesc: "统一调度，不丢任务",
-    cover: "/images/ai/covers/agent-orchestration.jpg",
+    title: "多人指令自动排队，结果按时推到飞书",
+    shortDesc: "忙时不丢单，到点自动交",
+    cover: "/images/ai/covers/agent-orchestration.webp",
     tone: "from-fuchsia-700 via-violet-950 to-indigo-900",
     date: "2026-05-30",
     summary: [
@@ -190,7 +190,7 @@ export const caseDetails: CaseDetail[] = [
     ],
     painTitle: "单点脚本为什么撑不起公司",
     pain:
-      "多人同时下指令容易互相抢跑；产物生成后若不能稳定进群/进盘，Agent 就只是个人工具，成不了团队基础设施。",
+      "多人同时下指令容易互相抢跑；产物生成后若不能稳定进群/进盘，Agent 就只是单点脚本，成不了团队基础设施。",
     aiTitle: "底座解决什么",
     aiBlocks: [
       {
@@ -209,9 +209,9 @@ export const caseDetails: CaseDetail[] = [
   {
     slug: "qa-knowledge-base",
     status: "已落地",
-    title: "企业知识问答：制度 SOP 秒回，答案自带出处",
-    shortDesc: "秒回带出处，答不了转人",
-    cover: "/images/ai/covers/qa-knowledge-base.jpg",
+    title: "公司资料秒查，答案带来源",
+    shortDesc: "问制度/SOP，答不了转人",
+    cover: "/images/ai/covers/qa-knowledge-base.webp",
     tone: "from-purple-700 via-zinc-950 to-violet-900",
     date: "2026-05-30",
     summary: [
@@ -238,6 +238,102 @@ export const caseDetails: CaseDetail[] = [
       "持续更新知识源；处理边界疑难。制度变更后及时换文档，问答质量才稳。",
     statusNote:
       "✅ 已落地：可按现有飞书文档体系接入。效果随知识维护质量提升而增强。",
+  },
+  {
+    slug: "logistics-tracking",
+    status: "已落地",
+    title: "运单自动盯进度，延误滞留自动通知调度",
+    shortDesc: "到港延误滞留，卡片直接推人",
+    cover: "/images/ai/covers/logistics-tracking.webp",
+    tone: "from-sky-800 via-slate-950 to-violet-900",
+    date: "2026-08-12",
+    summary: [
+      "面向货代、仓储、干线运输团队：把“查船期/车队到哪了、催交单、异常口头通知”从人工盯梢里拆出来。",
+      "单号进入协同群或业务系统后，Agent 自动抓取运单节点；到港、延误、滞留即生成格式化卡片推给调度与客户。",
+      "同步挂载私有规则库（计费、港口费用、报关验货 SOP），调度口语提问即可对照出处作答。",
+      "操作日志、费用超标风控与权限访问全程可追；人仍负责改约、改派与客诉决策。",
+    ],
+    painTitle: "供应链 / 物流团队每天耗在哪",
+    pain:
+      "大量工时耗在逐票查状态、排队预约、催司机交单、异常件靠电话和微信口头同步。港口单证与计费规则散落在文件夹里，新人问、老人答；费用变更事后难追溯，责任边界不清。",
+    aiTitle: "Agent 怎么替你盯节点、查规则、留审计",
+    aiBlocks: [
+      {
+        title: "1、收单建档",
+        body: "协同群或系统出现运单号后自动识别建档，进入跟踪队列，减少手工登记。",
+      },
+      {
+        title: "2、私有规则库（RAG）",
+        body: "航线/车队计费、超期堆存费、报关验货 SOP 等入库；调度随手问检疫单证或费用口径，答案附出处，减少翻文档和口头口径不一致。",
+      },
+      {
+        title: "3、节点轮询",
+        body: "按规则抓取在途、到港、预约、签收等状态，异常阈值可配置，避免漏盯。",
+      },
+      {
+        title: "4、异常卡片推送",
+        body: "一旦命中到港 / 延误 / 滞留等条件，生成统一格式卡片推送调度与客户，替代逐个打电话或私聊。",
+      },
+      {
+        title: "5、审计与风控",
+        body: "谁改字段、谁点确认全程记操作日志；堆存费/费用预估超阈值自动拦截并推送负责人；敏感规则库按岗位授权、访问留痕。",
+      },
+      {
+        title: "6、人审例外",
+        body: "正常节点静默推进；改约窗口、运力调配、客户安抚由调度确认后执行，AI 不越权下单。",
+      },
+    ],
+    humanTitle: "人守住什么",
+    human:
+      "运力安排、客户承诺、费用变更与重大异常升级。Agent 负责看见、催办、规则检索与留痕，不替代调度拍板。",
+    statusNote:
+      "✅ 可项目制落地：先接 1 条线路或 1 个仓库试点，跑通「收单→规则库查答→追踪→告警→审计留痕→人审」后再扩节点。演示为行业通用示意，不绑定具体企业品牌。",
+  },
+  {
+    slug: "trade-spec-qa",
+    status: "已落地",
+    title: "规格关税秒问秒回，客户需求自动记成一行",
+    shortDesc: "查参数带出处，询盘自动摘要",
+    cover: "/images/ai/covers/trade-spec-qa.webp",
+    tone: "from-emerald-800 via-violet-950 to-fuchsia-900",
+    date: "2026-08-12",
+    summary: [
+      "面向外贸、大宗原料、工业品电商：把规格书、MSDS、HS/关税说明、历史报价与合同条款做成私有知识库。",
+      "业务员口语提问即可拿到带出处的参数与参考价；同时把客户询盘提炼成一行需求摘要写入台账。",
+      "AI 提取、员工改字段、老板审批步步进审计日志；毛利过低等业务风险可自动拦截并推送负责人。",
+      "底价等核心库按岗位授权、访问留痕；锁价、信用与交期承诺仍由人确认，避免 AI 越权报价。",
+    ],
+    painTitle: "新业务员 / 客服卡在哪",
+    pain:
+      "塑料、化工等产品参数繁杂，查 PDF 慢、问老人更慢；老板也难以及时知道「今天询盘客户到底要什么」。信息散落在聊天记录与表格里，跟进容易断档；改价与特批事后难追责，底价泄露风险也让老板不放心。",
+    aiTitle: "Agent 怎么同时解决「查、记、审」",
+    aiBlocks: [
+      {
+        title: "1、私有知识库入库（RAG）",
+        body: "产品规格书、MSDS、HS/关税表、阶梯报价与合同条款整理进私有库，支持按牌号 / 规格检索，权限可按岗位分级。",
+      },
+      {
+        title: "2、口语查答带出处",
+        body: "如「某牌号耐温多少、发往某国关税多少」，数秒返回答案并附原文出处，减少翻文档时间与乱说风险。",
+      },
+      {
+        title: "3、询盘自动摘要",
+        body: "客户杂乱描述自动提炼为结构化一行（品名、数量、交期、含税到厂等）写入表格/飞书多维表。",
+      },
+      {
+        title: "4、工单转交带摘要",
+        body: "需要转交时自动生成上下文摘要，接手人不用翻长聊天记录。",
+      },
+      {
+        title: "5、操作 / 风控 / 权限审计",
+        body: "谁改数量或价格、谁点最终确认全程留痕；毛利预估过低等自动拦截并推送负责人；底价库访问按授权记日志，降低商业秘密顾虑。",
+      },
+    ],
+    humanTitle: "人守住什么",
+    human:
+      "特价审批、授信判断、交期承诺与合同条款。AI 负责快查、摘要与审计留痕，不直接锁死对外报价。",
+    statusNote:
+      "✅ 可项目制落地：先导入一类主力产品线规格书做样例，验收「查得准、摘要得全、审计可追」，再扩品类。演示为行业通用示意，隐去具体公司名。",
   },
 ];
 
