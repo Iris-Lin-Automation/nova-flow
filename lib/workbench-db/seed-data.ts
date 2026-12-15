@@ -420,7 +420,7 @@ We understand you are also comparing a Vietnam option. Happy to clarify packing,
 Could you confirm preferred payment terms (T/T deposit vs LC) so we can prepare the PI draft?
 
 Best regards,
-Pengjiang Export Desk (Demo)
+Pengjiang Export Desk
 Jiangmen · China`,
     sources: [
       {
@@ -490,7 +490,7 @@ Thank you for your interest in PJ-SH-Thermostatic.
 Please confirm target market finish preference and whether you need CE carton docs with the sample.
 
 Best regards,
-Pengjiang Export Desk (Demo)
+Pengjiang Export Desk
 Jiangmen · China`,
     sources: [
       {
@@ -556,7 +556,7 @@ Net30 can remain available for Mekong Home based on your payment record — fina
 Shall I prepare a formal PI for your review?
 
 Best regards,
-Pengjiang Export Desk (Demo)
+Pengjiang Export Desk
 Jiangmen · China`,
     sources: [
       {
@@ -629,7 +629,7 @@ Thank you for your inquiry on JT018431P11 (dual handle wall mounted basin mixer)
 Please confirm preferred payment terms and whether you need OEM logo on the faceplate.
 
 Best regards,
-Pengjiang Export Desk (Demo)
+Pengjiang Export Desk
 Jiangmen · China`,
     sources: [
       {

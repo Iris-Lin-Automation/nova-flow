@@ -137,8 +137,8 @@ export function DemoSwitcher({ active }: { active: DemoSlug }) {
             <DemoVideo
               src="/videos/feishu-ops-dashboard.mp4"
               poster="/videos/feishu-ops-dashboard-poster.jpg"
-              title="千川 / 抖店经营仪表盘 · 演示"
-              caption="滑入视口自动静音播放，可打开声音或用控制条操作。"
+              title="千川 / 抖店经营仪表盘"
+              caption="进入页面后自动播放；可打开声音或拖动进度。"
             />
           ) : null}
           {active === "logistics" ? <IndustryDemo variant="logistics" /> : null}

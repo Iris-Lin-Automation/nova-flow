@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { isDemoMode } from "@/lib/workbench-db/client";
 import { loadWorkbenchState } from "@/lib/workbench-db/repo";
 import { seedWorkbenchDatabase } from "@/lib/workbench-db/seed";
 
@@ -17,6 +18,7 @@ export async function GET() {
   try {
     await seedWorkbenchDatabase(false);
     const state = await loadWorkbenchState();
+    const demo = isDemoMode();
     const metrics = {
       total: state.inquiries.length,
       pendingReply: state.inquiries.filter((i) => PENDING.has(i.status)).length,
@@ -25,13 +27,11 @@ export async function GET() {
       followUpsOpen: state.followUps.filter((t) => !t.done).length,
       withDraft: state.inquiries.filter((i) => Boolean(i.draft)).length,
       auditCount: state.auditLogs.length,
-      limitations: [
-        "尚未接真实 WhatsApp（墨鸽二期）",
-        "邮件/WhatsApp 入站目前可模拟",
-        "锁价与账期必须人工确认后发出",
-      ],
+      demoMode: demo,
+      // 仅返回业务约束；不暴露 DATABASE_URL / 路线图等实现细节
+      limitations: ["锁价与账期须人工确认后再发出"],
     };
-    return NextResponse.json({ ok: true, ...state, metrics });
+    return NextResponse.json({ ok: true, demoMode: demo, ...state, metrics });
   } catch (error) {
     const message = error instanceof Error ? error.message : "unknown error";
     return NextResponse.json({ ok: false, error: message }, { status: 500 });

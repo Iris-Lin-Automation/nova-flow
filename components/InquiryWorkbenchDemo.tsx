@@ -139,7 +139,7 @@ function MetricsStrip({ metrics }: { metrics: LiveMetrics | null }) {
       </div>
       {metrics.limitations?.[0] ? (
         <p className="text-[11px] leading-5 text-violet-200/55">
-          未完成：{metrics.limitations.join(" · ")}
+          {metrics.limitations.join(" · ")}
         </p>
       ) : null}
     </div>
@@ -150,14 +150,13 @@ function OpenView({ metrics }: { metrics: LiveMetrics | null }) {
   return (
     <div className="space-y-4">
       <p className="text-sm leading-6 text-violet-100/75">
-        下面嵌的是完整「站外询盘中枢」演示站（已并入 Nova Flow）。可切换询盘中心、档案、知识库、AI
-        助手（含质量闸门）、跟进与通道接入。
+        可切换询盘中心、客户档案、产品知识库、AI 回复助手、跟进提醒与通道接入。
       </p>
       <MetricsStrip metrics={metrics} />
       <div className="overflow-hidden rounded-xl border border-white/15 bg-black/40">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 px-3 py-2">
           <p className="text-[11px] font-semibold tracking-wide text-violet-200/70">
-            LIVE WORKBENCH · /workbench/
+            站外询盘中枢
           </p>
           <a
             href={WORKBENCH_HREF}
@@ -165,7 +164,7 @@ function OpenView({ metrics }: { metrics: LiveMetrics | null }) {
             rel="noreferrer"
             className="rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-500 px-3 py-1 text-[11px] font-semibold text-white"
           >
-            新标签全屏打开
+            全屏打开
           </a>
         </div>
         <iframe

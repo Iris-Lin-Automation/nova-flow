@@ -53,5 +53,5 @@ export const inquiryFlowCaps = [
   { title: "产品知识库", body: "规格/认证可检索，草稿带来源。" },
   { title: "AI 回复助手", body: "出英文草稿 + 缺项/风险/打分闸门；人审后才放行。" },
   { title: "跟进提醒", body: "识别要样品/砍价/下单意向，生成待办。" },
-  { title: "通道接入", body: "邮件优先；WhatsApp 可二期挂接（当前可模拟）。" },
+  { title: "通道接入", body: "邮件优先接入；WhatsApp 可按业务需要扩展。" },
 ];

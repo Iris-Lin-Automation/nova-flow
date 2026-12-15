@@ -113,7 +113,7 @@ We understand you are also comparing Vietnam. Our Jiangmen factory supports stab
 Please let me know if you need a formal PI.
 
 Best regards,
-Pengjiang Smart Home (Demo Factory)
+Pengjiang Smart Home
 Jiangmen · China`,
     priceHint: "轻量落地参考：¥5,000–15,000 · 询盘知识库 + 自动起草回复",
   },
@@ -156,7 +156,7 @@ Payment for bulk: 30% T/T deposit, 70% before shipment.
 I can send a one-page spec sheet and a sample PI draft today. Which finish/color do you prefer for the sample?
 
 Best regards,
-Pengjiang Smart Home (Demo Factory)`,
+Pengjiang Smart Home`,
     priceHint: "轻量落地参考：¥5,000–15,000 · 新客询盘标准回复模板",
   },
   {
@@ -194,7 +194,7 @@ Good to hear from you — we can support your Black Friday restock.
 I will prepare PI today. Please confirm shipping mark / carton mark if any change vs last shipment.
 
 Best regards,
-Pengjiang Smart Home (Demo Factory)`,
+Pengjiang Smart Home`,
     priceHint: "轻量落地参考：¥8,000–20,000 · 老客复购自动带历史价",
   },
 ];
